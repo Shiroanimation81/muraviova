@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertex Architects — Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,400;14..32,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">Vertex<span>Arch</span></div>
+      <input type="checkbox" id="nav-trigger" aria-label="открыть меню">
+      <label class="nav-toggle" for="nav-trigger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О бюро</a></li>
+        <li><a href="projects.html">Проекты</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="portfolio.html">Портфолио</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="blog.html">Блог</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="fade-up">Архитектура <br><span>будущего</span> сегодня</h1>
+        <p class="fade-up fade-up-d1">Vertex Architects — бюро с характером. Создаём пространства, в которых хочется жить.</p>
+        <a href="projects.html" class="btn fade-up fade-up-d2">Смотреть проекты <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section class="section-pad" id="about">
+      <div class="container">
+        <h2 class="section-title">О бюро</h2>
+        <p style="max-width: 700px; margin-bottom: calc(var(--baseline) * 4);">Основаны в 2012, более 50 реализованных проектов. Ценности: устойчивость, эстетика, инновации.</p>
+        <div class="team-grid">
+          <article class="team-card">
+            <img src="img/aleksei.webp" alt="Алексей Воронов">
+            <h4>Алексей Воронов</h4>
+            <p>Главный архитектор</p>
+          </article>
+          <article class="team-card">
+            <img src="img/ekarerina.webp" alt="Екатерина Смирнова">
+            <h4>Екатерина Смирнова</h4>
+            <p>Дизайн-директор</p>
+          </article>
+          <article class="team-card">
+            <img src="img/dmitri.webp" alt="Дмитрий Коваль">
+            <h4>Дмитрий Коваль</h4>
+            <p>Старший проектировщик</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-paper" id="projects">
+      <div class="container">
+        <h2 class="section-title">Последние проекты</h2>
+        <div class="grid-4">
+          <article class="card">
+            <img class="card-img" src="img/nova.jpg" alt="Жилой комплекс «Нова»">
+            <div class="card-body">
+              <h3 class="card-title">ЖК «Нова»</h3>
+              <p class="card-text">Современный жилой комплекс с панорамными видами.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="img/prism.jpg" alt="Бизнес-центр «Призма»">
+            <div class="card-body">
+              <h3 class="card-title">БЦ «Призма»</h3>
+              <p class="card-text">Инновационный офисный центр.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="img/sfera.jpg" alt="Музей «Сфера»">
+            <div class="card-body">
+              <h3 class="card-title">Музей «Сфера»</h3>
+              <p class="card-text">Общественное пространство нового поколения.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="img/clubdom.webp" alt="Клубный дом «Биография»">
+            <div class="card-body">
+              <h3 class="card-title">Клубный дом «Биография»</h3>
+              <p class="card-text">Элитный жилой комплекс в центре города.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+      <p>© 2026 Vertex Architects — создаём пространства</p>
+    </div>
+  </footer>
+</body>
+</html>

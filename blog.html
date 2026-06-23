@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertex Architects — Блог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,400;14..32,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style/styles.css">
+  
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">Vertex<span>Arch</span></div>
+      <input type="checkbox" id="nav-trigger" aria-label="открыть меню">
+      <label class="nav-toggle" for="nav-trigger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О бюро</a></li>
+        <li><a href="projects.html">Проекты</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="portfolio.html">Портфолио</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="blog.html">Блог</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-pad">
+      <div class="container">
+        <h1 class="section-title">Блог</h1>
+        <p style="margin-bottom: calc(var(--baseline) * 4);">Статьи о современной архитектуре, дизайне и градостроительстве</p>
+
+        <div class="blog-grid">
+          <div>
+            <article class="blog-card blog-card-full" id="post1">
+              <a href="#post1-content" class="blog-link">
+                <img src="img/nova.jpg" alt="Современная архитектура">
+                <div class="blog-meta"><i class="far fa-calendar-alt"></i> 15 июня 2026 · <i class="far fa-clock"></i> 5 мин чтения</div>
+                <h3>Биофильный дизайн в городах будущего</h3>
+                <p class="blog-excerpt">Как интеграция природы в городскую среду меняет качество жизни и создаёт устойчивые экосистемы.</p>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Устойчивость</span>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Городской дизайн</span>
+              </a>
+            </article>
+
+            <article class="blog-card blog-card-full" id="post2">
+              <a href="#post2-content" class="blog-link">
+                <img src="img/prism.jpg" alt="Современный офис">
+                <div class="blog-meta"><i class="far fa-calendar-alt"></i> 2 июня 2026 · <i class="far fa-clock"></i> 7 мин чтения</div>
+                <h3>Тренды в офисной архитектуре 2026</h3>
+                <p class="blog-excerpt">Гибкие пространства, экологичные материалы и новые форматы рабочих мест — что ждёт нас в ближайшие годы.</p>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Коммерция</span>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Тренды</span>
+              </a>
+            </article>
+
+            <article class="blog-card blog-card-full" id="post3">
+              <a href="#post3-content" class="blog-link">
+                <img src="img/sfera.jpg" alt="Реконструкция">
+                <div class="blog-meta"><i class="far fa-calendar-alt"></i> 20 мая 2026 · <i class="far fa-clock"></i> 4 мин чтения</div>
+                <h3>Реконструкция исторических зданий: вызовы и решения</h3>
+                <p class="blog-excerpt">Как сохранить исторический облик и при этом создать современное функциональное пространство.</p>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Реставрация</span>
+                <span class="blog-tag"><i class="fas fa-tag"></i> История</span>
+              </a>
+            </article>
+
+            <article class="blog-card blog-card-full" id="post4">
+              <a href="#post4-content" class="blog-link">
+                <img src="img/bg.jpg" alt="Элитное жилье">
+                <div class="blog-meta"><i class="far fa-calendar-alt"></i> 5 мая 2026 · <i class="far fa-clock"></i> 6 мин чтения</div>
+                <h3>Элитное жилье: новые стандарты комфорта</h3>
+                <p class="blog-excerpt">Какие требования предъявляют к жилой недвижимости в премиальном сегменте и как мы их реализуем.</p>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Жилье</span>
+                <span class="blog-tag"><i class="fas fa-tag"></i> Премиум</span>
+              </a>
+            </article>
+          </div>
+
+          <aside>
+            <div style="background: white; padding: calc(var(--baseline) * 3); border-radius: 24px; box-shadow: var(--shadow-card); position: sticky; top: 100px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: calc(var(--baseline) * 2);">
+                <i class="fas fa-book-open text-accent"></i> Читать
+              </h4>
+              
+              <div id="post1-content" class="post-content">
+                <img src="img/nova.jpg" alt="Иллюстрация статьи">
+                <h3 class="post-title">Биофильный дизайн в городах будущего</h3>
+                <div class="post-meta"><i class="far fa-calendar-alt"></i> 15 июня 2026 · <i class="far fa-clock"></i> 5 мин чтения</div>
+                <p class="post-text">Как интеграция природы в городскую среду меняет качество жизни и создаёт устойчивые экосистемы. Исследования показывают, что наличие зелёных зон в городах снижает уровень стресса, улучшает качество воздуха и способствует социальной активности.</p>
+                <div class="post-tags">
+                  <span class="blog-tag">Устойчивость</span>
+                  <span class="blog-tag">Городской дизайн</span>
+                </div>
+                <p class="post-full-text">Полный текст статьи доступен по запросу.</p>
+              </div>
+
+              <div id="post2-content" class="post-content">
+                <img src="img/prism.jpg" alt="Иллюстрация статьи">
+                <h3 class="post-title">Тренды в офисной архитектуре 2026</h3>
+                <div class="post-meta"><i class="far fa-calendar-alt"></i> 2 июня 2026 · <i class="far fa-clock"></i> 7 мин чтения</div>
+                <p class="post-text">Гибкие пространства, экологичные материалы и новые форматы рабочих мест — что ждёт нас в ближайшие годы. Офисы будущего становятся более адаптивными, с акцентом на здоровье сотрудников и устойчивое развитие.</p>
+                <div class="post-tags">
+                  <span class="blog-tag">Коммерция</span>
+                  <span class="blog-tag">Тренды</span>
+                </div>
+                <p class="post-full-text">Полный текст статьи доступен по запросу.</p>
+              </div>
+
+              <div id="post3-content" class="post-content">
+                <img src="img/sfera.jpg" alt="Иллюстрация статьи">
+                <h3 class="post-title">Реконструкция исторических зданий: вызовы и решения</h3>
+                <div class="post-meta"><i class="far fa-calendar-alt"></i> 20 мая 2026 · <i class="far fa-clock"></i> 4 мин чтения</div>
+                <p class="post-text">Как сохранить исторический облик и при этом создать современное функциональное пространство. Мы делимся опытом работы с объектами культурного наследия и находим баланс между прошлым и будущим.</p>
+                <div class="post-tags">
+                  <span class="blog-tag">Реставрация</span>
+                  <span class="blog-tag">История</span>
+                </div>
+                <p class="post-full-text">Полный текст статьи доступен по запросу.</p>
+              </div>
+
+              <div id="post4-content" class="post-content">
+                <img src="img/bg.jpg" alt="Иллюстрация статьи">
+                <h3 class="post-title">Элитное жилье: новые стандарты комфорта</h3>
+                <div class="post-meta"><i class="far fa-calendar-alt"></i> 5 мая 2026 · <i class="far fa-clock"></i> 6 мин чтения</div>
+                <p class="post-text">Какие требования предъявляют к жилой недвижимости в премиальном сегменте и как мы их реализуем. От приватности до экологичности — современные стандарты элитного жилья постоянно эволюционируют.</p>
+                <div class="post-tags">
+                  <span class="blog-tag">Жилье</span>
+                  <span class="blog-tag">Премиум</span>
+                </div>
+                <p class="post-full-text">Полный текст статьи доступен по запросу.</p>
+              </div>
+
+              <div id="default-message">
+                <p style="opacity: 0.6;">Нажмите на любую статью слева, чтобы прочитать её здесь.</p>
+                <p style="font-size: 0.9rem; opacity: 0.5; margin-top: var(--baseline);">
+                  <i class="fas fa-arrow-left"></i> Выберите статью из списка
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+      <p>© 2026 Vertex Architects — создаём пространства</p>
+    </div>
+  </footer>
+</body>
+</html>
